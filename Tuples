@@ -1,0 +1,29 @@
+# level1
+empty_tpl = tuple()
+brothers = ("Diggle", "Nathan", "John", "Oliver", "Jurek")
+sisters = ("Sarah", "Saga", "Keisha", "Stacy", "Thea")
+siblings = brothers + sisters
+num_of_siblings = len(siblings)
+family_members = list(siblings)
+family_members.append("Mora")
+family_members.append("Ben")
+family_members = tuple(family_members)
+*siblings, Mora, Ben = family_members
+print(*siblings)
+print(Mora)
+print(Ben)
+# level2
+fruits = ("orange", "lemon", "mango")
+vegetables = ("cabbage", "beet root", "spinach")
+animal_products = ("milk", "beef", "bacon")
+food_stuff_tp = fruits + vegetables + animal_products
+food_stuff_list = list(food_stuff_tp)
+food_stuff_list[(len(food_stuff_list)) // 2]
+food_stuff_list[:3]
+food_stuff_list[-3:]
+food_stuff_tp = tuple(food_stuff_list)
+del food_stuff_tp
+# check if it exists
+nordic_countries = ("Denmark", "Finland", "Iceland", "Norway", "Sweden")
+"Estonia" in nordic_countries
+"Iceland" in nordic_countries
