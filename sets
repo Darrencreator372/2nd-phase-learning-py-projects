@@ -1,0 +1,48 @@
+#     tkn, amt ,price
+eth = ("ETH", 3.5, 3200)
+link = ("LINK", 1000, 7.89)
+aave = ("AAVE", 50, 94.19)
+mkr = ("MKR", 10, 1013.24)
+ldo = ("LDO", 4500, 0.2233)
+holdings = [eth, link, aave, mkr, ldo]
+num_tokens = len(holdings)
+unique_tokens = {
+    holdings[0][0],
+    holdings[1][0],
+    holdings[2][0],
+    holdings[3][0],
+    holdings[4][0],
+}  # set
+# print(unique_tokens)
+# user input
+name = input("Enter Your Name:")
+addr = input("Enter Your Address:")
+clean_addr = addr.strip().replace(" ", "")
+short_addr = f"{clean_addr[:6]}...{clean_addr[-4:]}"
+# calculations
+eth_val = eth[1] * eth[2]
+link_val = link[1] * link[2]
+aave_val = aave[1] * aave[2]
+mkr_val = mkr[1] * mkr[2]
+ldo_val = ldo[1] * ldo[2]
+portfolio_val = eth_val + link_val + aave_val + mkr_val + ldo_val
+# output
+print("=" * 45)
+print("PORTFOLIO WITH TUPLES".center(45))
+print("=" * 45)
+print(f"Owner:\t{name}")
+print(f"Wallet:\t{short_addr}")
+print("-" * 45)
+print("Holdings:")
+# ETH   |  2.50  |  $8,126.88
+print(f"Token\t|\tAmount\t|\tValue")
+print(f"{eth[0]}\t|\t{eth[1]}\t|\t${eth_val:,.2f}")
+print(f"{link[0]}\t|\t{link[1]}\t|\t${link_val:,.2f}")
+print(f"{aave[0]}\t|\t{aave[1]}\t|\t${aave_val:,.2f}")
+print(f"{mkr[0]}\t|\t{mkr[1]}\t|\t${mkr_val:,.2f}")
+print(f"{ldo[0]}\t|\t{ldo[1]}\t|\t${ldo_val:,.2f}")
+print("-" * 45)
+print(f"Unique Tokens:\t{unique_tokens}")
+print(f"Total Different Tokens:\t{num_tokens}")
+print(f"Total Portfolio Value:\t${portfolio_val:,.2f}")
+print("=" * 45)
